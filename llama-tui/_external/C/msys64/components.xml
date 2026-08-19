@@ -1,0 +1,16 @@
+<Packages>
+    <ApplicationName>MSYS2</ApplicationName>
+    <ApplicationVersion>1.0.0</ApplicationVersion>
+    <Package>
+        <Name>com.msys2.root</Name>
+        <Title>MSYS2</Title>
+        <Description>Cygwin-derived Posix-like env. for Windows with Arch Linux's Pacman</Description>
+        <SortingPriority>0</SortingPriority>
+        <TreeName moveChildren="false"></TreeName>
+        <Version>20260611</Version>
+        <LastUpdateDate></LastUpdateDate>
+        <InstallDate>2026-08-19</InstallDate>
+        <Size>288055430</Size>
+        <Checkable>true</Checkable>
+    </Package>
+</Packages>

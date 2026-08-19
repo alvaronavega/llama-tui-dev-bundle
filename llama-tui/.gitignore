@@ -1,0 +1,6 @@
+go/pkg/mod/
+go/pkg/sumdb/
+.gopath/
+.gomodcache/
+go.work
+go.work.sum
